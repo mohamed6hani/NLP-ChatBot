@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ChatBot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <div class="main-container">
+        <aside class="history-panel" id="history-panel">
+            <h2>Chat history</h2>
+            <div class="history-content" id="history"></div>
+        </aside>
+        <main class="chat-container">
+            <header class="chat-header">
+                <button id="toggle-history" aria-expanded="true" aria-controls="history-panel">History</button>
+                <h1>Student ChatBot</h1>
+                <button id="new-chat">New chat</button>
+            </header>
+            <p class="note">Everything here is sample data. Try student number 1001, 1002 or 1003.</p>
+            <div class="chat-box" id="chat-box" aria-live="polite"></div>
+            <form class="chat-input" id="chat-form">
+                <input type="text" id="user-input" maxlength="500" autocomplete="off" aria-label="Your message" placeholder="Type your message here...">
+                <button id="send">Send</button>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

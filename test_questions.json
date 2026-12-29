@@ -1,0 +1,20 @@
+{
+  "greeting": ["good morning bot", "hiya", "hello there", "yo, anyone here?"],
+  "help": ["what kind of things do you know", "what are you able to do for students", "I'm new, what can I ask", "show me what you can answer"],
+  "thanks": ["cheers, that helped", "ok thank you so much", "great, appreciate it"],
+  "goodbye": ["I'm done, bye", "talk to you later", "that's all, see you"],
+  "grades": ["did I pass physics", "how did I do in calculus", "what mark did I get for programming", "I want to see my results", "which grade do I have in databases", "tell me my scores this term"],
+  "schedule": ["do I have anything on Tuesday", "which lectures do I have tomorrow", "when does my next lecture start", "am I free on Wednesday", "what's on my timetable today", "what room is my class in"],
+  "exams": ["when do finals begin", "is there a test coming up in physics", "what day is the calculus final", "how long until my midterm", "exam dates please"],
+  "summary": ["I missed lecture 2 of physics, what was it about", "give me the main points of the second calculus lecture", "recap lecture 3 for me", "what did we cover in programming lecture 1", "short version of lecture 1 please"],
+  "professor": ["who teaches databases", "I need to email my physics teacher", "when can I visit the calculus instructor in the office", "what is my lecturer's email address", "which doctor gives programming"],
+  "library": ["until when can I study in the library", "is the library open on Friday", "how can I borrow a book", "can I book a room to study with friends"],
+  "registration": ["I want to leave a course, how", "can I still add a course", "how can I switch to another major", "where do I sign up for next term's courses"],
+  "fees": ["how much time do I have to pay", "is there any help for students who can't afford fees", "can I get a scholarship", "I need a loan for my studies"],
+  "documents": ["I lost my student card", "I need an official copy of my grades for a job", "how can I get proof that I study here", "my ID card is broken, where do I go"],
+  "support": ["I can't log in to the portal", "the wifi is not working", "I forgot my password", "my university email stopped working"],
+  "careers": ["I am looking for an internship", "can somebody check my CV", "are there jobs for students here", "I need advice about my future career"],
+  "health": ["I feel sick, is there a doctor on campus", "I am very stressed and want to talk to somebody", "where is the clinic", "is there a therapist for students"],
+  "campus_life": ["which clubs can I join", "what events are happening this month", "where can I eat lunch", "I want to play football with a university team", "are rooms in the dorms still available"],
+  "off_topic": ["who won the world cup in 2022", "write me a poem about the sea", "what is the capital of Japan", "how do I cook rice", "is it going to rain tomorrow in Cairo", "which phone should I buy", "tell me a joke", "translate cat to French", "how old is the universe", "what's the price of gold", "play some music", "who is the president of France", "this movie was fantastic", "how do I fix my car engine", "what is 15 times 12", "recommend a good restaurant in Rome", "why is the sky blue", "I like turtles", "which team is winning tonight", "how tall is Mount Everest"]
+}

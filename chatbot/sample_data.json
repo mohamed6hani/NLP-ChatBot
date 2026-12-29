@@ -1,0 +1,32 @@
+{
+  "note": "Invented data for trying the chatbot. No real students, teachers or courses.",
+  "courses": {
+    "calculus": {"title": "Calculus", "also": ["math", "maths", "mathematics"], "teacher": "Dr. Sample One", "email": "one@example.edu", "office_hours": "Sunday 12:00-14:00, room B12",
+      "exam": "2027-01-17 10:00", "times": [["Sunday", "09:00", "Hall 101"], ["Tuesday", "11:00", "Hall 101"]],
+      "lectures": ["Limits: what a function gets close to near a point, and how to work it out from a graph or a table.", "Derivatives: the slope of a curve at one point, and the power, product and chain rules.", "Integrals: the area under a curve, and why integration undoes differentiation."]},
+    "physics": {"title": "Physics", "also": [], "teacher": "Dr. Sample Two", "email": "two@example.edu", "office_hours": "Monday 10:00-12:00, room C03",
+      "exam": "2027-01-19 10:00", "times": [["Monday", "09:00", "Lab 2"], ["Wednesday", "13:00", "Hall 204"]],
+      "lectures": ["Motion: distance, speed and acceleration, and reading them from graphs.", "Forces: Newton's three laws, weight and friction.", "Energy: kinetic and potential energy, and why the total stays the same."]},
+    "programming": {"title": "Programming", "also": ["coding", "python"], "teacher": "Dr. Sample Three", "email": "three@example.edu", "office_hours": "Tuesday 13:00-15:00, room A07",
+      "exam": "2027-01-21 12:00", "times": [["Sunday", "13:00", "Computer room 1"], ["Thursday", "10:00", "Computer room 1"]],
+      "lectures": ["Variables and types: storing numbers and text, and changing one into the other.", "Conditions and loops: choosing between steps and repeating them.", "Functions: giving a name to a set of steps so it can be used again."]},
+    "databases": {"title": "Databases", "also": ["database", "sql"], "teacher": "Dr. Sample Four", "email": "four@example.edu", "office_hours": "Wednesday 11:00-12:00, room A09",
+      "exam": "2027-01-24 12:00", "times": [["Tuesday", "09:00", "Computer room 2"], ["Thursday", "13:00", "Hall 204"]],
+      "lectures": ["Tables: rows, columns and keys, and why each fact is stored once.", "Queries: choosing rows with SELECT and WHERE.", "Joins: combining two tables through a shared key."]}
+  },
+  "students": {
+    "1001": {"calculus": "A-", "physics": "B+", "programming": "A"},
+    "1002": {"calculus": "C+", "programming": "B", "databases": "B+"},
+    "1003": {"physics": "D", "databases": "A", "programming": "C"}
+  },
+  "answers": {
+    "library": "The library is open Sunday to Thursday, 8:00 to 20:00. Borrow books and book study rooms at the front desk or in the student portal.",
+    "registration": "You can add, drop or swap courses in the student portal while registration is open. For a new major or a semester off, talk to your academic advisor first.",
+    "fees": "Fees are paid in the student portal, all at once or in parts. For scholarships, loans or more time to pay, contact the financial aid office.",
+    "documents": "The registrar's office gives out student cards, transcripts, enrolment letters and graduation papers. Bring any photo ID.",
+    "support": "For passwords, wifi, email or portal problems, use 'Forgot password' on the login page or contact IT support.",
+    "careers": "The career office helps with internships, part-time jobs, CVs and interviews. Its job list is in the student portal.",
+    "health": "The health centre has a doctor and a counsellor, and both are free for students. In an emergency, call your local emergency number straight away.",
+    "campus_life": "The student activities office can tell you about clubs, sports teams, events, food and rooms on campus."
+  }
+}
